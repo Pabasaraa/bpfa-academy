@@ -24,8 +24,7 @@
         "Access to all classes",
         "8 training sessions per month",
         "Equipment usage included",
-        "Progress tracking support",
-        "Nutrition guidance"
+        "Progress tracking support"
       ],
       "popular": true
     },
@@ -39,9 +38,7 @@
         "Access to all classes",
         "15 training sessions per month",
         "Equipment usage included",
-        "Personal progress reviews",
-        "Nutrition guidance",
-        "Priority class booking"
+        "Personal progress reviews"
       ],
       "popular": false
     }
@@ -60,8 +57,6 @@
         "Unlimited access to all classes",
         "4 months full membership",
         "Equipment usage included",
-        "Personal training sessions (2x)",
-        "Nutrition plan included",
         "Progress assessments"
       ],
       "popular": false
@@ -79,10 +74,7 @@
         "Unlimited access to all classes",
         "8 months full membership",
         "Equipment usage included",
-        "Personal training sessions (4x)",
-        "Complete nutrition program",
-        "Monthly progress reviews",
-        "Guest passes (2x per month)"
+        "Monthly progress reviews"
       ],
       "popular": true
     },
@@ -96,14 +88,10 @@
       "savings": 17000,
       "description": "Ultimate commitment to martial arts mastery",
       "features": [
+        "12 months full membership",
         "Unlimited access to all classes",
         "Full year membership",
         "Equipment usage included",
-        "Personal training sessions (6x)",
-        "Complete nutrition & meal planning",
-        "Bi-weekly progress reviews",
-        "Guest passes (4x per month)",
-        "Free martial arts gear package"
       ],
       "popular": false
     }
