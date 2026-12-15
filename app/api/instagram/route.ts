@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { InstagramAPI, getInstagramPostsFromUsername, extractInstagramUsername, type InstagramPost } from '@/lib/instagram';
 
+export const dynamic = 'force-dynamic';
+
 // Fallback posts when API is unavailable
 const fallbackPosts: InstagramPost[] = [
   {
